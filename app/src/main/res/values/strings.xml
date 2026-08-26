@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TestApplication</string>
+    <string name="accessibility_service_name">千问智发助手</string>
+    <string name="accessibility_service_description">监控前台应用，在通义千问等目标 App 内显示「千问智发」悬浮按钮：将预设提示词拼接到输入框文本并自动发送。</string>
+</resources>
